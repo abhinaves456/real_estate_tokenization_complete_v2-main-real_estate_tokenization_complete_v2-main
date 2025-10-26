@@ -1,0 +1,61 @@
+{
+  "user_id": "USER_DEMO_001",
+  "wallet_address": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb",
+  "started_at": "2025-10-26T14:32:30.506Z",
+  "status": "completed",
+  "aadhaar_verified": true,
+  "ekyc_data": {
+    "name": "Raj Kumar Sharma",
+    "dob": "1990-05-15",
+    "gender": "M",
+    "address": {
+      "house": "123",
+      "street": "MG Road",
+      "locality": "Bandra West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400050",
+      "country": "India"
+    },
+    "photo": "base64_photo_data_here",
+    "email": "raj.kumar@example.com",
+    "mobile": "+919876543210",
+    "aadhaar_last_4": "9012",
+    "verified_at": "2025-10-26T14:32:30.511Z"
+  },
+  "pan_verified": true,
+  "pan_data": {
+    "pan": "ABCDE1234F",
+    "name": "Raj Kumar Sharma",
+    "status": "Active",
+    "aadhaar_linked": true,
+    "category": "Individual",
+    "verified_at": "2025-10-26T14:32:30.512Z"
+  },
+  "bank_verified": true,
+  "bank_data": {
+    "account_number": "1234567890123456",
+    "ifsc_code": "SBIN0001234",
+    "account_holder_name": "Raj Kumar Sharma",
+    "bank_name": "State Bank of India",
+    "branch": "Bandra West Branch",
+    "account_type": "Savings",
+    "status": "Active",
+    "upi_id": "rajkumarsharma@sbi",
+    "verified_at": "2025-10-26T14:32:30.512Z"
+  },
+  "aml_cleared": true,
+  "aml_data": {
+    "name": "Raj Kumar Sharma",
+    "dob": "1990-05-15",
+    "screening_date": "2025-10-26T14:32:30.512Z",
+    "sanctions_match": false,
+    "pep_match": false,
+    "adverse_media_match": false,
+    "risk_score": 15,
+    "risk_level": "Low",
+    "cleared": true
+  },
+  "completed_at": "2025-10-26T14:32:30.512Z",
+  "kyc_level": "FULL"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "property_id": 1,
+    "name": "Luxury Apartment in Bandra West",
+    "ipfs_hash": "QmMockHash1x5ny6",
+    "ipfs_uri": "ipfs://QmMockHash1f5b56q",
+    "gateway_url": "https://gateway.pinata.cloud/ipfs/QmMockHash1"
+  },
+  {
+    "property_id": 2,
+    "name": "Commercial Office Space in Whitefield",
+    "ipfs_hash": "QmMockHash2txsq2q",
+    "ipfs_uri": "ipfs://QmMockHash2es5mx8",
+    "gateway_url": "https://gateway.pinata.cloud/ipfs/QmMockHash2"
+  }
+]
